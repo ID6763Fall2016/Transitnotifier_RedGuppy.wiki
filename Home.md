@@ -9,10 +9,9 @@
 ## About the code
 
 ## Component hookup
-Schematics
+
 ![](https://github.com/ID6763Fall2016/Transitnotifier_RedGuppy/blob/master/schematic.PNG)
 
-PCB
 ![](https://github.com/ID6763Fall2016/Transitnotifier_RedGuppy/blob/master/pcb.PNG)
 
 ## Fabrication
