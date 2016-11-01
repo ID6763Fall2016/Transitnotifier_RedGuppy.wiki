@@ -8,6 +8,7 @@
 
 ## About the code
 We use TinyXML to parse the data retrieved from https://gtbuses.herokuapp.com/. The request format is "https://gtbuses.herokuapp.com/multiPredictions?stops=route|stopname". We have 60 pixels representing 20 buses at max. For each 3 pixels, the first pixel represents 1 minute before the bus arriving at the bus stop, the middle pixel representing the exact time the bus arrives, and the last pixel representing the waiting time that bus will stay at the bus stop.
+We have 14 pin connected to NeoPixel and 15 pin connected to a push button. The push button is used to switch the bus route. Currently, we have trolley, tech square express and night bus. Each time the button is pushed, the request string will switch to another bus route. The code will retrieve the xml returned by the request and parse it to find the value after tag "minutes", which is the predicted arriving time of the bus. Then the code will find the tag "dirtag," which we use to count how many buses are displayed. Normally the clock will display the buses which will arrive at the stop within 60 minutes. However, when the closest bus to the stop is within 1 minute, the whole clock will turn to a countdown state for that specific bus, each pixel representing 1 second. 
 
 ## Component hookup
 
