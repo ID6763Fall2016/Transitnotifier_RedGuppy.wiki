@@ -7,6 +7,7 @@
 * Capacitor http://www.microcenter.com/product/421813/MC10-0024_470UF_25V_Radial_Capacitor_-_2_Pack 
 
 ## About the code
+We use TinyXML to parse the data retrieved from https://gtbuses.herokuapp.com/. The request format is "https://gtbuses.herokuapp.com/multiPredictions?stops=route|stopname". 
 
 ## Component hookup
 
